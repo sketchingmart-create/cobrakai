@@ -36,7 +36,7 @@
         <input class="search-login" type="text" required >
         <h4 class="title-login2" style="color: white;">mot de passe</h4>
         <input class="search-login" type="password" required >
-        <button style="color: red;" class="button-off"><a href="">connexion</a></button>
+        <button id="connexion" style="color: red;" class="button-off">connexion</button>
         <h4 onclick="location.href='index.html'" class="title-login-passeword" style="color: white;">mot de passe oublié ?</h4>
 
 
@@ -44,6 +44,7 @@
 
     
     <button style="color: red;" class="button-off2"><a href="nextindex.html">créer un compte</a></button>
+    <h3 id="obligatoire">champs obligatoire</h3>
         
 
 
@@ -70,6 +71,18 @@
 
   </style>  
   <script src="login.js"></script>
+  <script>
+    const obligatoire = document.getElementById("obligatoire");
+    const connexion = document.querySelector(".button-off");
+
+    connexion.addEventListener("click",() => {
+      obligatoire.style.display="flex";
+      console.log("vamos");
+
+    });
+  
+  
+  </script>
  </head>
 </body>
 </html>

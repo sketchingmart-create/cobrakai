@@ -682,6 +682,16 @@ margin-left: 640px;
 }
 
 
+#obligatoire {
+  color: yellow;
+  position: relative; 
+  left: 670px; 
+  top: -120px;
+  display: none;
+  
+}
+
+
 
 
 
