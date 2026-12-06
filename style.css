@@ -1,0 +1,687 @@
+.body {
+    margin: 0%;
+    font-family: "audiowide",sans-serif;
+    display: flex;
+    font-family: 'Edu VIC WA NT Guides', cursive;
+    justify-content: center;
+    align-items: center;
+    padding: 230px;
+    margin-top: 0%;
+    height: 800px;
+    margin: 0%;
+
+    background-image: url(images/cobrakai.png);
+    background-repeat: no-repeat;
+    background-size: 18px;
+    background-position: 100px center;
+}
+
+.image-centree {
+    display: flex;
+    justify-content: center;
+    margin-top: 200px;
+    height: 500px;
+}
+
+
+.container-barre {
+    display: flex;
+    align-items: center;
+    background: red;
+    margin: 10%;
+    padding: 3px;
+    margin-left: -990px;
+    width: 1800px;
+    margin-bottom: 60px;
+    margin-right: 0px;
+
+
+
+}
+
+
+.container-suitebarre {
+    align-items: center;
+    background: red;
+    margin: 10%;
+    padding: 3px;
+    margin-left: 0px;
+    width: 1400px;
+    margin-bottom: 60px;
+    margin-right: 0px;
+
+
+
+}
+
+
+
+
+.img-cobrakai {
+    opacity: 1;
+    transition: opacity 0,5s ease;
+
+
+
+}
+
+
+.img-cobrakai:hover {
+    opacity: 0,3;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.menu {
+    position: fixed;
+    top: 0%;
+    left: 0;
+    width: 100%;
+    background: rgb(0, 0, 0);
+    padding: 0px;;
+    
+    
+
+    display: flex;
+    height: 90px;
+    align-items: center;
+    justify-content: space-between;
+
+
+
+
+
+
+}
+
+.links {
+    display: flex;
+    gap: 10px;
+
+
+
+
+}
+
+
+.menu a{
+    color: rgb(251, 6, 6);
+    margin-right: 0px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 0%;
+    white-space: nowrap;
+
+
+}
+
+.menu a img {
+    display: flex;
+    width: 100px;
+
+
+
+
+}
+
+.logo {
+    width: 200px;
+    height: auto;
+
+
+
+}
+
+
+.buttons {
+    display: flex;
+
+
+}
+
+.button {
+    margin-left: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    white-space: now;
+
+
+
+
+
+
+}
+
+
+.button2 {
+    margin-left: 40px;
+    font-family:  'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   
+    
+
+
+
+
+
+}
+
+
+.button3 {
+    margin-left: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    white-space: now;
+
+
+
+
+
+
+}
+
+
+.button-off {
+    align-items: center;
+    text-align: center;
+    border: none;
+    border-radius: 5x;
+    color: red;
+    background: white;
+    padding: 10px;
+    width: 90px;
+    margin-top: 0px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 210px;
+
+
+
+
+}
+
+.button-off :hover{
+    background-color: rgb(249, 230, 230);
+
+
+}
+
+
+
+
+
+
+.container-connexion {
+    align-items: center;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    border: none;
+    border-radius: 0%;
+    background: red;
+    padding: 112px;
+    width: 210px;
+    margin-top: 220px;
+    margin-left: 520px;
+
+
+
+
+
+
+}
+
+
+.search-login {
+ display: flex;
+ flex: 1;
+ max-width: 300px;
+ flex-direction: column;
+ margin: 0 0px;
+ width: 800px;
+ padding: 8px;
+ border-radius: 0px;
+ border: none;
+ outline: none;
+ font-size: 16px;
+ margin-bottom: 20px;
+ margin-top: 0px;
+ 
+
+
+
+
+}
+
+
+.title-login {
+    margin-right: 176px;
+    white-space: nowrap;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top: 20%;
+    margin-bottom: 2px;
+
+
+
+
+}
+
+
+.title-login2 {
+    margin-right: 195px;
+    white-space: nowrap;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top: 3px;
+    margin-bottom: 2px;
+
+    
+
+
+
+
+}
+
+
+.title-login-principal {
+    margin-top: -80px;
+
+
+
+}
+
+.title-login-password {
+    margin-right: 250px;
+    margin-left: -50px;
+    color: white;
+
+
+
+}
+
+
+.title-lawrence {
+    margin-top: 200px;
+    white-space: nowrap;
+    color: white;
+    margin-left: 140px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+
+
+
+}
+
+
+.title-lawrence2 {
+    margin-top: 80px;
+    white-space: nowrap;
+    color: white;
+    margin-left: 10px;
+
+
+
+
+}
+
+
+
+.title-lawrence3 {
+    margin-top: 0px;
+    white-space: nowrap;
+    color: white;
+    margin-left: 10px;
+
+
+
+
+}
+
+
+.title-lawrence4 {
+    margin-top: 0px;
+    white-space: nowrap;
+    color: white;
+    margin-left: 10px;
+
+
+
+
+}
+
+
+.title-lawrence5 {
+    margin-top: 0px;
+    white-space: nowrap;
+    color: white;
+    margin-left: 10px;
+
+
+
+
+}
+
+
+.title-lawrence6 {
+    margin-top: 70px;
+    white-space: nowrap;
+    color: rgb(229, 25, 25);
+    margin-left: 10px;
+
+
+
+
+}
+
+
+.title-lawrence7 {
+    margin-top: 100px;
+    white-space: nowrap;
+    color: white;
+    margin-left: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+
+
+
+}
+
+
+.container-ligne {
+ display: flex;
+ gap: 20px;
+
+
+}
+
+.lawrence-photo {
+    width: 400px;
+    height: auto;
+    margin-right: 50px;
+    margin-left: 400px;
+    margin-top: -480px;
+
+
+
+
+}
+
+
+.logo-compte {
+    width: 20px;
+    height: auto;
+    margin-left: 800px;
+    margin-right: 80px;
+
+
+
+
+}
+
+.container-barre-next {
+    display: flex;
+    align-items: center;
+    background: red;
+    margin: 10%;
+    padding: 3px;
+    margin-left: -9900px;
+    width: 1800px;
+    margin-bottom: 80px;
+    margin-right: 0px;
+
+
+
+
+
+
+
+}
+
+
+.container-cours {
+    align-items: center;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    border: none;
+    border-radius: 0%;
+    background: red;
+    padding: 152px;
+    width: 210px;
+    margin-top: -420px;
+    margin-left: 450px;
+    position: relative;
+    height: 0px;
+
+
+
+
+
+}
+
+
+.title-étapes {
+    white-space: nowrap;
+    margin-top: -140px;
+
+
+
+
+}
+
+
+.search-étapes {
+ display: flex;
+ flex: 1;
+ max-width: 300px;
+ flex-direction: column;
+ margin: 0 0px;
+ width: 800px;
+ padding: 8px;
+ border-radius: 0px;
+ border: none;
+ outline: none;
+ font-size: 16px;
+ margin-bottom: 29px;
+ margin-top: 0px;
+ 
+
+
+
+
+}
+
+
+.title-étapes2 {
+    margin-right: 210px;
+    white-space: nowrap;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top: 0%;
+    margin-bottom: 2px;
+    margin-left: -80px;
+
+
+
+
+}
+
+
+
+.search-étapes2 {
+ display: flex;
+ flex: 1;
+ max-width: 300px;
+ flex-direction: column;
+ margin: 0 0px;
+ width: 800px;
+ padding: 8px;
+ border-radius: 0px;
+ border: none;
+ outline: none;
+ font-size: 16px;
+ margin-bottom: 109px;
+ margin-top: 0px;
+ 
+
+
+
+
+}
+
+
+.title-étapes3 {
+    margin-right: 210px;
+    white-space: nowrap;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top: 0%;
+    margin-bottom: 2px;
+
+
+
+
+}
+
+
+.button-off2 {
+    align-items: center;
+    text-align: center;
+    border: none;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    border-radius: 3px;
+    color: rgb(0, 162, 255);
+    background: white;
+    padding: 10px;
+    width: 170px;
+    margin-top: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 210px;
+    margin-left: 640px;
+
+
+
+
+}
+
+.button-off2 :hover{
+    background-color: rgb(249, 230, 230);
+
+
+}
+
+.title-étapes4 {
+    margin-right: 210px;
+    white-space: nowrap;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top: 0%;
+    margin-bottom: 2px;
+    margin-left: -0px;
+
+
+
+
+}
+
+
+.span {
+    margin-top: -40px;
+
+
+
+
+}
+
+
+.button-off3 {
+align-items: center;
+text-align: center;
+border: none;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+border-radius: 3px;
+color: rgb(0, 162, 255);
+background: white;
+padding: 10px;
+width: 170px;
+margin-top: -80px;
+text-decoration: none;
+font-weight: bold;
+margin-right: 630px;
+margin-left: 640px;
+
+
+
+
+
+}
+
+.title-cookie {
+    margin-top: -19px;
+    margin-left: 2px;
+    white-space: nowrap;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+
+
+
+
+}
+
+.checkbox {
+    margin-left: -210px;
+    border-radius: 30px;
+
+
+
+}
+
+
+.input-group {
+    position: relative;
+    margin-bottom: 25px;
+
+
+
+}
+
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-bottom: 2px solid #ddd;
+  background: transparent;
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+/* Label animé */
+.input-group label {
+    position: absolute;
+    left: 0;
+    top: 12px;
+    color: #ddd;
+    pointer-events: none;
+    transition: 0.3s;
+
+}
+
+.input-group input:focus + label,
+.input-group input:valid + label {
+  top: -10px;
+  font-size: 12px;
+  color: #fff;
+}
+
+
+
+
+
