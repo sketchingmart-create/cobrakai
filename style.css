@@ -691,7 +691,46 @@ margin-left: 640px;
   
 }
 
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
 
+.popup {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    width: 145%;
+    height: 210px;
+    background: red;
+    border: none;
+    border-radius: 0%;
+    position: relative;
+    top: -320px;
+    left: -620px;
+    display: none;
+    animation: slide 0.5s ease-out forwards;
+}
 
+@keyframes slide {
+    from {
+        opacity: 0;
+        transform: translateY(-24px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    
+}
+
+#title-voix {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 200;
+    color: white;
+    position: relative;
+    left: 1100px;
+}
 
 
