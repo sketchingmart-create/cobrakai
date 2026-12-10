@@ -31,11 +31,15 @@ plus.addEventListener("click", spawnPalette);
 const customCompte = document.querySelector(".custom-compte");
 const profil1 = document.querySelector(".profil1");
 const profil2 = document.querySelector(".profil2");
+const profil3 = document.querySelector(".profil3")
 
 function activePoing() {
     customCompte.style.backgroundImage = 'url("images/poind.jpg")';
     customCompte.style.backgroundSize = "cover";
     customCompte.style.backgroundPosition = "center";
+    profil1.style.border = "2px solid black";
+    profil3.style.border = "2px solid red";
+    profil2.style.border = "2px solid red";
     
    
     
@@ -50,12 +54,31 @@ function activePoing2() {
     customCompte.style.backgroundImage = 'url("images/poindbleu.jpg")';
     customCompte.style.backgroundSize = "cover";
     customCompte.style.backgroundPosition = "center";
+    profil3.style.border = "2px solid red";
+    profil2.style.border = "2px solid black";
+    profil1.style.border = "2px solid red";
     
    
     
 }
 
 profil2.addEventListener("click", activePoing2);
+
+
+
+
+function activePoing3() {
+    customCompte.style.backgroundImage = 'url("images/poindorange.jpg")';
+    customCompte.style.backgroundSize = "cover";
+    customCompte.style.backgroundPosition = "center";
+    profil3.style.border= "2px solid black";
+    profil2.style.border = "2px solid red";
+    profil1.style.border = "2px solid red";
+   
+    
+}
+
+profil3.addEventListener("click", activePoing3);
 
 
 
