@@ -203,7 +203,7 @@
     width: 90px;
     margin-top: 0px;
     text-decoration: none;
-    font-weight: bold;
+    font-weight: 900;
     margin-right: 210px;
 
 
@@ -420,7 +420,7 @@
 .logo-compte {
     width: 20px;
     height: auto;
-    margin-left: 800px;
+    margin-left: 690px;
     margin-right: 80px;
 
 
@@ -858,7 +858,7 @@ main {
     justify-content: center;
     gap: 20px;
     flex-wrap: nowrap;
-    width: 270px;
+    width: 340px;
     height: 260px;
     background: white;
     border-radius: 10px;
@@ -940,3 +940,18 @@ main {
 .profil4:hover {
     transform: scale(1.1);
 }
+
+ .palette-profil section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    left: -285px;
+    filter: sepia(100%) ;
+  
+  
+  
+}
+
+
+
