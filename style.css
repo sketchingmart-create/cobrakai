@@ -804,6 +804,7 @@ main {
     border: 2px solid red;
     border-radius: 13px;
     position: relative;
+    top: -720px;
     display: none;
     animation: slide-compte 1s ease-out;
     margin-left: 140px;
@@ -864,7 +865,7 @@ main {
     border-radius: 10px;
     position: relative;
     left: 740px;
-    top: -320px;
+    top: -1030px;
     display: none;
     animation: slide2 0.25s ease-in;
 }
@@ -941,7 +942,7 @@ main {
     transform: scale(1.1);
 }
 
- .palette-profil section {
+.palette-profil section {
     display: flex;
     flex-direction: column;
     justify-content: center;
